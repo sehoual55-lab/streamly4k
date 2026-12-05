@@ -134,6 +134,30 @@
 .s4p-trust span{display:flex;gap:8px;align-items:center}
 .s4p-trust svg{width:16px;height:16px;color:var(--s4-or)}
 @media(max-width:860px){.s4p-grid{grid-template-columns:1fr;max-width:460px;gap:40px}.s4p-head h2{font-size:34px}}
+/* 4 in one row */
+.s4p-grid{max-width:1340px!important;grid-template-columns:repeat(4,1fr)!important;gap:22px!important}
+.s4p-card{padding:34px 26px 28px!important}
+.s4p-price .m{font-size:52px!important}
+/* 12-month card: orange background effect */
+.s4p-card.pop{border:1px solid rgba(255,138,61,.75)!important;
+  background:radial-gradient(130% 70% at 50% 0%,rgba(255,110,40,.55),rgba(255,90,31,.18) 45%,transparent 75%),
+             radial-gradient(90% 60% at 50% 110%,rgba(255,90,31,.35),transparent 70%),
+             linear-gradient(180deg,#2a140b,#160c08)!important;
+  box-shadow:0 0 0 1px rgba(255,138,61,.25),0 30px 90px -20px rgba(255,90,31,.75),0 0 120px -30px rgba(255,120,50,.6)!important;
+  animation:s4p-glow 3.2s ease-in-out infinite}
+@keyframes s4p-glow{0%,100%{box-shadow:0 0 0 1px rgba(255,138,61,.25),0 30px 90px -20px rgba(255,90,31,.7),0 0 110px -30px rgba(255,120,50,.5)}
+  50%{box-shadow:0 0 0 1px rgba(255,160,90,.45),0 30px 110px -16px rgba(255,90,31,.95),0 0 150px -24px rgba(255,130,60,.8)}}
+.s4p-card.pop .s4p-step{background:rgba(10,6,4,.55);border-color:rgba(255,138,61,.3)}
+.s4p-card.pop .s4p-price .m{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#fff!important}
+.s4p-card.pop .s4p-price .c,.s4p-card.pop .s4p-conn,.s4p-card.pop .s4p-dur{color:#ffd2b8}
+.s4p-card.pop .s4p-feats li{color:#fff}
+.s4p-card.pop .s4p-feats svg{color:#ffb27a}
+.s4p-card.pop .s4p-cta{background:#fff;color:#ff5a1f!important;box-shadow:0 12px 30px -10px rgba(0,0,0,.6)}
+.s4p-card.pop .s4p-rib{background:#fff;color:#ff5a1f}
+@media(max-width:1200px){.s4p-grid{grid-template-columns:repeat(2,1fr)!important;max-width:900px!important;gap:40px 24px!important}}
+@media(max-width:640px){.s4p-grid{grid-template-columns:1fr!important;max-width:440px!important}}
+@media(prefers-reduced-motion:reduce){.s4p-card.pop{animation:none}}
+
 </style>
 <div class="wrap s4p">
   <div class="s4p-head">
