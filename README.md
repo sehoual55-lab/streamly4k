@@ -20,7 +20,7 @@ No build step required to deploy: the `streamly4k/` folder is the site.
 Open `assets/js/config.js` and change:
 
 ```js
-whatsapp: "12025550123",            // your real number, digits only, no + and no spaces
+whatsapp: "447412820613",            // your real number, digits only, no + and no spaces
 email:    "support@streamly4k.com", // your real support address
 ```
 

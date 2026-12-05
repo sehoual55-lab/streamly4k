@@ -15,7 +15,7 @@
      RESEND_API_KEY   an API key from resend.com (free tier is plenty)
      ORDER_TO         where your notifications go, e.g. support@streamly4k.com
      ORDER_FROM       a verified sender, e.g. "Streamly4K <orders@streamly4k.com>"
-     WHATSAPP         digits only, e.g. 16615413954   (optional, used in the
+     WHATSAPP         digits only, e.g. 447412820613   (optional, used in the
                       customer email's button)
 
    Resend needs the sending DOMAIN verified before ORDER_FROM will work —

@@ -36,7 +36,7 @@ Without these the site works but sends no email. In Vercel →
 | `RESEND_API_KEY` | your key from resend.com |
 | `ORDER_TO` | support@streamly4k.com |
 | `ORDER_FROM` | `Streamly4K <orders@streamly4k.com>` |
-| `WHATSAPP` | 16615413954 |
+| `WHATSAPP` | 447412820613 |
 
 Add them to **Production, Preview and Development**, then **redeploy** —
 Vercel only reads them at build time, so an existing deployment will not

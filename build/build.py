@@ -866,7 +866,7 @@ def build_support_pages():
   <div class="wrap">
     <div class="grid g-3 reveal">
       <a href="#" data-wa="Hi {BRAND}!" class="card card--hover"><span class="card__icon">{icon('wa')}</span>
-        <h3>WhatsApp</h3><p><span data-wa-text>+1 (661) 541-3954</span> — the fastest route. Typical reply time is a few minutes, 24/7.</p>
+        <h3>WhatsApp</h3><p><span data-wa-text>+44 7412 820613</span> — the fastest route. Typical reply time is a few minutes, 24/7.</p>
         <span class="link-arrow small" style="margin-top:14px">Open chat {icon('arrow')}</span></a>
       <a href="#" data-mail class="card card--hover"><span class="card__icon">{icon('mail')}</span>
         <h3>Email</h3><p><span data-mail-text>support@streamly4k.com</span> — best for invoices and refunds.</p>

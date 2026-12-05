@@ -29,7 +29,7 @@ In Vercel: **Project → Settings → Environment Variables**.
 | `RESEND_API_KEY` | `re_xxxxxxxx` | yes |
 | `ORDER_TO` | `support@streamly4k.com` | yes |
 | `ORDER_FROM` | `Streamly4K <orders@streamly4k.com>` | yes |
-| `WHATSAPP` | `16615413954` | optional |
+| `WHATSAPP` | `447412820613` | optional |
 
 ## Getting the key
 
