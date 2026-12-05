@@ -835,7 +835,7 @@
 .s4p-head h2{font-family:var(--s4-H);font-size:46px;font-weight:800;letter-spacing:-.02em;margin:10px 0 0;line-height:1.1}
 .s4p-head h2 span{background:var(--s4-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .s4p-head p{color:var(--s4-mut);font-size:17px;margin-top:12px}
-.s4p-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;align-items:stretch}
+.s4p-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:46px 30px;align-items:stretch}
 .s4p-card{position:relative;background:var(--s4-card);border:1px solid var(--s4-line);border-radius:22px;padding:40px 38px 38px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
 .s4p-card:hover{border-color:var(--s4-line2);transform:translateY(-4px)}
 .s4p-card.pop{border-color:rgba(255,90,31,.55);background:radial-gradient(120% 50% at 50% 0%,rgba(255,90,31,.13),transparent 70%),var(--s4-card);box-shadow:0 0 0 1px rgba(255,90,31,.15),0 30px 90px -30px rgba(255,90,31,.45)}
@@ -868,7 +868,7 @@
 .s4p-trust{max-width:1200px;margin:40px auto 0;display:flex;justify-content:center;flex-wrap:wrap;gap:30px;color:var(--s4-mut);font-size:14px}
 .s4p-trust span{display:flex;gap:8px;align-items:center}
 .s4p-trust svg{width:16px;height:16px;color:var(--s4-or)}
-@media(max-width:980px){.s4p-grid{grid-template-columns:1fr;max-width:460px;gap:40px}.s4p-head h2{font-size:34px}}
+@media(max-width:860px){.s4p-grid{grid-template-columns:1fr;max-width:460px;gap:40px}.s4p-head h2{font-size:34px}}
 </style>
 <div class="wrap s4p">
   <div class="s4p-head">
@@ -887,9 +887,10 @@
 <script>
 (function(){
   var PLANS=[
-    {name:"Basic",tag:"STARTER",months:3,price:39.99},
-    {name:"Standard",tag:"SAVE 12%",months:6,price:69.99},
-    {name:"Premium",tag:"SAVE 37%",months:12,price:99.99,popular:true}
+    {name:"Monthly",tag:"TRY IT",months:1,price:19.99},
+    {name:"Basic",tag:"SAVE 33%",months:3,price:39.99},
+    {name:"Standard",tag:"SAVE 42%",months:6,price:69.99},
+    {name:"Premium",tag:"SAVE 58%",months:12,price:99.99,popular:true}
   ];
   var FEATURES=["25,000+ Live TV Channels","120,000+ Movies & Series","4K, HDR & Full HD Quality","All the Sport (football, basketball, combat sports and more)","International Channels","Anti-Freeze Servers","EPG (TV Guide Included)","Works on Every Device","24/7 WhatsApp & Email Support","Live in 5–15 Minutes"];
   var MAX=5, dev=PLANS.map(function(){return 1});
@@ -904,7 +905,7 @@
       return '<div class="s4p-card'+(p.popular?' pop':'')+'">'+
         (p.popular?'<div class="s4p-rib">'+crown+'Most Popular</div>':'')+
         '<div class="s4p-title"><h3>'+p.name+'</h3><span class="s4p-tag">'+p.tag+'</span></div>'+
-        '<div class="s4p-dur">'+p.months+' Months</div>'+
+        '<div class="s4p-dur">'+p.months+(p.months>1?' Months':' Month')+'</div>'+
         '<div class="s4p-price"><span class="m">$'+s[0]+'</span><span class="c">.'+s[1]+'</span></div>'+
         '<div class="s4p-conn"><b>'+n+'</b> device'+(n>1?'s':'')+' · ≈ $'+(t/p.months).toFixed(2)+'/mo</div>'+
         '<div class="s4p-step"><div class="r"><span class="l">Devices</span><div class="ctl">'+

@@ -41,7 +41,7 @@ a{color:inherit;text-decoration:none}
 .dur{font-size:20px;color:#d4d4da;margin-top:14px}
 .devtxt{color:var(--mut);margin-top:6px}
 
-.switch{display:flex;gap:8px;margin-top:26px}
+.switch{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
 .switch button{padding:9px 16px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.02);font-family:var(--H);font-weight:600;font-size:14px;color:var(--mut);transition:.15s}
 .switch button:hover{border-color:var(--or);color:#fff}
 .switch button.on{background:var(--grad);border-color:transparent;color:#fff}
@@ -207,9 +207,10 @@ a{color:inherit;text-decoration:none}
 const WA_NUMBER="447412820613";
 
 const PLANS={
-  Basic:   {tag:"STARTER", months:3,  price:39.99},
-  Standard:{tag:"SAVE 12%",months:6,  price:69.99},
-  Premium: {tag:"SAVE 37%",months:12, price:99.99}
+  Monthly: {tag:"TRY IT",  months:1,  price:19.99},
+  Basic:   {tag:"SAVE 33%",months:3,  price:39.99},
+  Standard:{tag:"SAVE 42%",months:6,  price:69.99},
+  Premium: {tag:"SAVE 58%",months:12, price:99.99}
 };
 const FEATURES=["25,000+ Live TV Channels","120,000+ Movies & Series","4K, HDR & Full HD Quality","All the Sport","International Channels","Anti-Freeze Servers","EPG (TV Guide Included)","Works on Every Device","24/7 WhatsApp & Email Support","Live in 5–15 Minutes"];
 const MAX=5;
@@ -224,13 +225,13 @@ $('feats').innerHTML=FEATURES.map(f=>`<li>${check}${f}</li>`).join('');
 function render(){
   const p=PLANS[plan],t=total(p,dev),[d,c]=t.toFixed(2).split('.');
   $('pName').textContent=plan;$('pTag').textContent=p.tag;
-  $('pDur').textContent=p.months+' Months';
+  $('pDur').textContent=p.months+(p.months>1?' Months':' Month');
   $('pDev').textContent=dev+' device'+(dev>1?'s':'');
   $('dv').textContent=dev;$('minus').disabled=dev<=1;$('plus').disabled=dev>=MAX;
   $('pMain').textContent='$'+d;$('pCents').textContent='.'+c;
   $('pPm').textContent='≈ $'+(t/p.months).toFixed(2)+' / month · one-time payment';
   $('btnTxt').textContent='Complete Order — $'+t.toFixed(2);
-  $('sw').innerHTML=Object.entries(PLANS).map(([k,v])=>`<button type="button" data-p="${k}" class="${k===plan?'on':''}">${v.months} Months</button>`).join('');
+  $('sw').innerHTML=Object.entries(PLANS).map(([k,v])=>`<button type="button" data-p="${k}" class="${k===plan?'on':''}">${v.months} Month${v.months>1?'s':''}</button>`).join('');
   try{history.replaceState(null,'','?plan='+plan+'&devices='+dev)}catch(e){}
 }
 $('sw').onclick=e=>{const b=e.target.closest('[data-p]');if(b){plan=b.dataset.p;render()}};
@@ -247,12 +248,12 @@ function placeOrder(){
   const b=check_($('fPhone'),phone.length>=6&&phone.length<=15);
   if(!(a&&b))return;
   const p=PLANS[plan];
-  $('doneTxt').innerHTML=`Your <b>${plan} · ${p.months} months · ${dev} device${dev>1?'s':''}</b> order for <b>$${total(p,dev).toFixed(2)}</b> is ready. Press <b>Send</b> in WhatsApp and we'll reply with your invoice within minutes. Didn't send it yet? Tap the button below.`;
+  $('doneTxt').innerHTML=`Your <b>${plan} · ${p.months} month${p.months>1?'s':''} · ${dev} device${dev>1?'s':''}</b> order for <b>$${total(p,dev).toFixed(2)}</b> is ready. Press <b>Send</b> in WhatsApp and we'll reply with your invoice within minutes. Didn't send it yet? Tap the button below.`;
   $('form').classList.add('sent');
   const msg=[
     "Hi Streamly4K! I'd like to order:",
     "",
-    `Plan: ${plan} (${p.months} months)`,
+    `Plan: ${plan} (${p.months} month${p.months>1?'s':''})`,
     `Devices: ${dev}`,
     `Total: $${total(p,dev).toFixed(2)}`,
     "",
