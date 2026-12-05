@@ -124,6 +124,128 @@
       <div class="stats"><div class="stats__item"><div class="stats__num">25,000+</div><div class="stats__label">Live channels</div></div><div class="stats__item"><div class="stats__num">120,000+</div><div class="stats__label">Movies &amp; series</div></div><div class="stats__item"><div class="stats__num">99.9%</div><div class="stats__label">Server uptime target</div></div><div class="stats__item"><div class="stats__num">Up to 4K</div><div class="stats__label">Picture quality</div></div></div>
     </div>
   </div>
+</section><section class="section" id="pricing">
+<style>
+.s4p{--s4-card:#131315;--s4-box:#1a1a1d;--s4-line:#232328;--s4-line2:#2f2f36;--s4-or:#ff5a1f;--s4-or2:#ff8a3d;--s4-grad:linear-gradient(135deg,#ff5a1f,#ff8a3d);--s4-mut:#9b9ba3;--s4-H:Outfit,system-ui,sans-serif;color:#fff}
+.s4p *{box-sizing:border-box}
+.s4p-head{text-align:center;margin-bottom:64px}
+.s4p-eye{font-family:var(--s4-H);font-weight:700;font-size:13px;letter-spacing:.16em;color:var(--s4-or);text-transform:uppercase}
+.s4p-head h2{font-family:var(--s4-H);font-size:46px;font-weight:800;letter-spacing:-.02em;margin:10px 0 0;line-height:1.1}
+.s4p-head h2 span{background:var(--s4-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.s4p-head p{color:var(--s4-mut);font-size:17px;margin-top:12px}
+.s4p-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:46px 30px;align-items:stretch}
+.s4p-card{position:relative;background:var(--s4-card);border:1px solid var(--s4-line);border-radius:22px;padding:40px 38px 38px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.s4p-card:hover{border-color:var(--s4-line2);transform:translateY(-4px)}
+.s4p-card.pop{border-color:rgba(255,90,31,.55);background:radial-gradient(120% 50% at 50% 0%,rgba(255,90,31,.13),transparent 70%),var(--s4-card);box-shadow:0 0 0 1px rgba(255,90,31,.15),0 30px 90px -30px rgba(255,90,31,.45)}
+.s4p-rib{position:absolute;top:-15px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:var(--s4-grad);color:#fff;font-family:var(--s4-H);font-weight:700;font-size:14px;padding:6px 16px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 24px -6px rgba(255,90,31,.7)}
+.s4p-rib svg{width:15px;height:15px}
+.s4p-title{display:flex;align-items:center;gap:10px}
+.s4p-title h3{font-family:var(--s4-H);font-size:26px;font-weight:700;margin:0}
+.s4p-tag{font-family:var(--s4-H);font-weight:700;font-size:11px;letter-spacing:.06em;padding:4px 9px;border-radius:999px;color:var(--s4-or2);background:rgba(255,90,31,.12);border:1px solid rgba(255,90,31,.3)}
+.s4p-dur{color:var(--s4-mut);font-size:16px;margin-top:6px}
+.s4p-price{display:flex;align-items:baseline;margin-top:30px;font-family:var(--s4-H)}
+.s4p-price .m{font-size:62px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.s4p-price .c{font-size:30px;font-weight:700;color:var(--s4-mut);margin-left:3px}
+.s4p-card.pop .s4p-price .m{background:var(--s4-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.s4p-conn{color:var(--s4-mut);font-size:16px;margin-top:10px}
+.s4p-conn b{color:#fff;font-weight:500}
+.s4p-step{background:var(--s4-box);border:1px solid var(--s4-line);border-radius:16px;padding:18px 20px;margin-top:30px}
+.s4p-step .r{display:flex;align-items:center;justify-content:space-between}
+.s4p-step .l{font-family:var(--s4-H);font-weight:600;font-size:16px}
+.s4p-step .ctl{display:flex;align-items:center;gap:14px}
+.s4p-step button{width:36px;height:36px;border-radius:50%;background:#111113;border:1px solid var(--s4-line2);color:#fff;font-size:20px;line-height:1;display:grid;place-items:center;cursor:pointer;padding:0;transition:.15s}
+.s4p-step button:hover:not(:disabled){border-color:var(--s4-or);color:var(--s4-or)}
+.s4p-step button:disabled{opacity:.35;cursor:default}
+.s4p-step .v{min-width:16px;text-align:center;font-family:var(--s4-H);font-weight:700;font-size:20px;color:var(--s4-or)}
+.s4p-step .n{color:var(--s4-mut);font-size:13.5px;margin-top:12px;line-height:1.5}
+.s4p-feats{list-style:none;display:grid;gap:16px;margin:34px 0 36px;padding:0;flex:1}
+.s4p-feats li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#dcdce1;line-height:1.45;margin:0}
+.s4p-feats svg{width:16px;height:16px;flex:none;margin-top:3px;color:var(--s4-or)}
+.s4p-cta{display:flex;align-items:center;justify-content:center;gap:8px;height:58px;border-radius:14px;font-family:var(--s4-H);font-weight:700;font-size:18px;background:var(--s4-grad);color:#fff!important;text-decoration:none!important;box-shadow:0 12px 30px -10px rgba(255,90,31,.7);transition:.2s}
+.s4p-cta:hover{transform:translateY(-2px);box-shadow:0 16px 36px -10px rgba(255,90,31,.85)}
+.s4p-trust{max-width:1200px;margin:40px auto 0;display:flex;justify-content:center;flex-wrap:wrap;gap:30px;color:var(--s4-mut);font-size:14px}
+.s4p-trust span{display:flex;gap:8px;align-items:center}
+.s4p-trust svg{width:16px;height:16px;color:var(--s4-or)}
+@media(max-width:860px){.s4p-grid{grid-template-columns:1fr;max-width:460px;gap:40px}.s4p-head h2{font-size:34px}}
+/* 4 in one row */
+.s4p-grid{max-width:1340px!important;grid-template-columns:repeat(4,1fr)!important;gap:22px!important}
+.s4p-card{padding:34px 26px 28px!important}
+.s4p-price .m{font-size:52px!important}
+/* 12-month card: orange background effect */
+.s4p-card.pop{border:1px solid rgba(255,138,61,.75)!important;
+  background:radial-gradient(130% 70% at 50% 0%,rgba(255,110,40,.55),rgba(255,90,31,.18) 45%,transparent 75%),
+             radial-gradient(90% 60% at 50% 110%,rgba(255,90,31,.35),transparent 70%),
+             linear-gradient(180deg,#2a140b,#160c08)!important;
+  box-shadow:0 0 0 1px rgba(255,138,61,.25),0 30px 90px -20px rgba(255,90,31,.75),0 0 120px -30px rgba(255,120,50,.6)!important;
+  animation:s4p-glow 3.2s ease-in-out infinite}
+@keyframes s4p-glow{0%,100%{box-shadow:0 0 0 1px rgba(255,138,61,.25),0 30px 90px -20px rgba(255,90,31,.7),0 0 110px -30px rgba(255,120,50,.5)}
+  50%{box-shadow:0 0 0 1px rgba(255,160,90,.45),0 30px 110px -16px rgba(255,90,31,.95),0 0 150px -24px rgba(255,130,60,.8)}}
+.s4p-card.pop .s4p-step{background:rgba(10,6,4,.55);border-color:rgba(255,138,61,.3)}
+.s4p-card.pop .s4p-price .m{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#fff!important}
+.s4p-card.pop .s4p-price .c,.s4p-card.pop .s4p-conn,.s4p-card.pop .s4p-dur{color:#ffd2b8}
+.s4p-card.pop .s4p-feats li{color:#fff}
+.s4p-card.pop .s4p-feats svg{color:#ffb27a}
+.s4p-card.pop .s4p-cta{background:#fff;color:#ff5a1f!important;box-shadow:0 12px 30px -10px rgba(0,0,0,.6)}
+.s4p-card.pop .s4p-rib{background:#fff;color:#ff5a1f}
+@media(max-width:1200px){.s4p-grid{grid-template-columns:repeat(2,1fr)!important;max-width:900px!important;gap:40px 24px!important}}
+@media(max-width:640px){.s4p-grid{grid-template-columns:1fr!important;max-width:440px!important}}
+@media(prefers-reduced-motion:reduce){.s4p-card.pop{animation:none}}
+
+</style>
+<div class="wrap s4p">
+  <div class="s4p-head">
+    <div class="s4p-eye">Pricing</div>
+    <h2>Pick your <span>plan</span></h2>
+    <p>One-time payment. No auto-renewal. Everything included.</p>
+  </div>
+  <div class="s4p-grid" id="s4p-plans"></div>
+  <div class="s4p-trust">
+    <span><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Live in 5–15 min</span>
+    <span><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>7-day money-back guarantee</span>
+    <span><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>24/7 WhatsApp &amp; email support</span>
+    <span><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Visa · Mastercard · Apple Pay · Google Pay · Revolut · Wise</span>
+  </div>
+</div>
+<script>
+(function(){
+  var PLANS=[
+    {name:"Monthly",tag:"TRY IT",months:1,price:19.99},
+    {name:"Basic",tag:"SAVE 33%",months:3,price:39.99},
+    {name:"Standard",tag:"SAVE 42%",months:6,price:69.99},
+    {name:"Premium",tag:"SAVE 58%",months:12,price:99.99,popular:true}
+  ];
+  var FEATURES=["25,000+ Live TV Channels","120,000+ Movies & Series","4K, HDR & Full HD Quality","All the Sport (football, basketball, combat sports and more)","International Channels","Anti-Freeze Servers","EPG (TV Guide Included)","Works on Every Device","24/7 WhatsApp & Email Support","Live in 5–15 Minutes"];
+  var MAX=5, dev=PLANS.map(function(){return 1});
+  function total(p,n){return n===1?p.price:Math.round(p.price*(1+.5*(n-1)))-0.01}
+  var ck='<svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var crown='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5L3 8z"/></svg>';
+  var ar='<svg width="18" height="18" viewBox="0 0 20 20"><path d="M4 10h12m-5-5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var box=document.getElementById('s4p-plans');
+  function render(){
+    box.innerHTML=PLANS.map(function(p,i){
+      var n=dev[i],t=total(p,n),s=t.toFixed(2).split('.');
+      return '<div class="s4p-card'+(p.popular?' pop':'')+'">'+
+        (p.popular?'<div class="s4p-rib">'+crown+'Most Popular</div>':'')+
+        '<div class="s4p-title"><h3>'+p.name+'</h3><span class="s4p-tag">'+p.tag+'</span></div>'+
+        '<div class="s4p-dur">'+p.months+(p.months>1?' Months':' Month')+'</div>'+
+        '<div class="s4p-price"><span class="m">$'+s[0]+'</span><span class="c">.'+s[1]+'</span></div>'+
+        '<div class="s4p-conn"><b>'+n+'</b> device'+(n>1?'s':'')+' · ≈ $'+(t/p.months).toFixed(2)+'/mo</div>'+
+        '<div class="s4p-step"><div class="r"><span class="l">Devices</span><div class="ctl">'+
+          '<button type="button" aria-label="Remove a device" data-i="'+i+'" data-d="-1"'+(n<=1?' disabled':'')+'>−</button>'+
+          '<span class="v">'+n+'</span>'+
+          '<button type="button" aria-label="Add a device" data-i="'+i+'" data-d="1"'+(n>=MAX?' disabled':'')+'>+</button></div></div>'+
+          '<div class="n">Each additional device is +50% of the plan price.</div></div>'+
+        '<ul class="s4p-feats">'+FEATURES.map(function(f){return '<li>'+ck+f+'</li>'}).join('')+'</ul>'+
+        '<a class="s4p-cta" href="/order?plan='+p.name+'&devices='+n+'">Order Now '+ar+'</a></div>';
+    }).join('');
+  }
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('[data-i]');if(!b)return;
+    var i=+b.dataset.i;dev[i]=Math.min(MAX,Math.max(1,dev[i]+(+b.dataset.d)));render();
+  });
+  render();
+})();
+</script>
 </section><section class="section section--alt" id="channels">
   <div class="wrap">
     <div class="section-head reveal">
@@ -826,128 +948,6 @@
       </div>
     </div>
   </div>
-</section><section class="section" id="pricing">
-<style>
-.s4p{--s4-card:#131315;--s4-box:#1a1a1d;--s4-line:#232328;--s4-line2:#2f2f36;--s4-or:#ff5a1f;--s4-or2:#ff8a3d;--s4-grad:linear-gradient(135deg,#ff5a1f,#ff8a3d);--s4-mut:#9b9ba3;--s4-H:Outfit,system-ui,sans-serif;color:#fff}
-.s4p *{box-sizing:border-box}
-.s4p-head{text-align:center;margin-bottom:64px}
-.s4p-eye{font-family:var(--s4-H);font-weight:700;font-size:13px;letter-spacing:.16em;color:var(--s4-or);text-transform:uppercase}
-.s4p-head h2{font-family:var(--s4-H);font-size:46px;font-weight:800;letter-spacing:-.02em;margin:10px 0 0;line-height:1.1}
-.s4p-head h2 span{background:var(--s4-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.s4p-head p{color:var(--s4-mut);font-size:17px;margin-top:12px}
-.s4p-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:46px 30px;align-items:stretch}
-.s4p-card{position:relative;background:var(--s4-card);border:1px solid var(--s4-line);border-radius:22px;padding:40px 38px 38px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
-.s4p-card:hover{border-color:var(--s4-line2);transform:translateY(-4px)}
-.s4p-card.pop{border-color:rgba(255,90,31,.55);background:radial-gradient(120% 50% at 50% 0%,rgba(255,90,31,.13),transparent 70%),var(--s4-card);box-shadow:0 0 0 1px rgba(255,90,31,.15),0 30px 90px -30px rgba(255,90,31,.45)}
-.s4p-rib{position:absolute;top:-15px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:var(--s4-grad);color:#fff;font-family:var(--s4-H);font-weight:700;font-size:14px;padding:6px 16px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 24px -6px rgba(255,90,31,.7)}
-.s4p-rib svg{width:15px;height:15px}
-.s4p-title{display:flex;align-items:center;gap:10px}
-.s4p-title h3{font-family:var(--s4-H);font-size:26px;font-weight:700;margin:0}
-.s4p-tag{font-family:var(--s4-H);font-weight:700;font-size:11px;letter-spacing:.06em;padding:4px 9px;border-radius:999px;color:var(--s4-or2);background:rgba(255,90,31,.12);border:1px solid rgba(255,90,31,.3)}
-.s4p-dur{color:var(--s4-mut);font-size:16px;margin-top:6px}
-.s4p-price{display:flex;align-items:baseline;margin-top:30px;font-family:var(--s4-H)}
-.s4p-price .m{font-size:62px;font-weight:800;letter-spacing:-.03em;line-height:1}
-.s4p-price .c{font-size:30px;font-weight:700;color:var(--s4-mut);margin-left:3px}
-.s4p-card.pop .s4p-price .m{background:var(--s4-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.s4p-conn{color:var(--s4-mut);font-size:16px;margin-top:10px}
-.s4p-conn b{color:#fff;font-weight:500}
-.s4p-step{background:var(--s4-box);border:1px solid var(--s4-line);border-radius:16px;padding:18px 20px;margin-top:30px}
-.s4p-step .r{display:flex;align-items:center;justify-content:space-between}
-.s4p-step .l{font-family:var(--s4-H);font-weight:600;font-size:16px}
-.s4p-step .ctl{display:flex;align-items:center;gap:14px}
-.s4p-step button{width:36px;height:36px;border-radius:50%;background:#111113;border:1px solid var(--s4-line2);color:#fff;font-size:20px;line-height:1;display:grid;place-items:center;cursor:pointer;padding:0;transition:.15s}
-.s4p-step button:hover:not(:disabled){border-color:var(--s4-or);color:var(--s4-or)}
-.s4p-step button:disabled{opacity:.35;cursor:default}
-.s4p-step .v{min-width:16px;text-align:center;font-family:var(--s4-H);font-weight:700;font-size:20px;color:var(--s4-or)}
-.s4p-step .n{color:var(--s4-mut);font-size:13.5px;margin-top:12px;line-height:1.5}
-.s4p-feats{list-style:none;display:grid;gap:16px;margin:34px 0 36px;padding:0;flex:1}
-.s4p-feats li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#dcdce1;line-height:1.45;margin:0}
-.s4p-feats svg{width:16px;height:16px;flex:none;margin-top:3px;color:var(--s4-or)}
-.s4p-cta{display:flex;align-items:center;justify-content:center;gap:8px;height:58px;border-radius:14px;font-family:var(--s4-H);font-weight:700;font-size:18px;background:var(--s4-grad);color:#fff!important;text-decoration:none!important;box-shadow:0 12px 30px -10px rgba(255,90,31,.7);transition:.2s}
-.s4p-cta:hover{transform:translateY(-2px);box-shadow:0 16px 36px -10px rgba(255,90,31,.85)}
-.s4p-trust{max-width:1200px;margin:40px auto 0;display:flex;justify-content:center;flex-wrap:wrap;gap:30px;color:var(--s4-mut);font-size:14px}
-.s4p-trust span{display:flex;gap:8px;align-items:center}
-.s4p-trust svg{width:16px;height:16px;color:var(--s4-or)}
-@media(max-width:860px){.s4p-grid{grid-template-columns:1fr;max-width:460px;gap:40px}.s4p-head h2{font-size:34px}}
-/* 4 in one row */
-.s4p-grid{max-width:1340px!important;grid-template-columns:repeat(4,1fr)!important;gap:22px!important}
-.s4p-card{padding:34px 26px 28px!important}
-.s4p-price .m{font-size:52px!important}
-/* 12-month card: orange background effect */
-.s4p-card.pop{border:1px solid rgba(255,138,61,.75)!important;
-  background:radial-gradient(130% 70% at 50% 0%,rgba(255,110,40,.55),rgba(255,90,31,.18) 45%,transparent 75%),
-             radial-gradient(90% 60% at 50% 110%,rgba(255,90,31,.35),transparent 70%),
-             linear-gradient(180deg,#2a140b,#160c08)!important;
-  box-shadow:0 0 0 1px rgba(255,138,61,.25),0 30px 90px -20px rgba(255,90,31,.75),0 0 120px -30px rgba(255,120,50,.6)!important;
-  animation:s4p-glow 3.2s ease-in-out infinite}
-@keyframes s4p-glow{0%,100%{box-shadow:0 0 0 1px rgba(255,138,61,.25),0 30px 90px -20px rgba(255,90,31,.7),0 0 110px -30px rgba(255,120,50,.5)}
-  50%{box-shadow:0 0 0 1px rgba(255,160,90,.45),0 30px 110px -16px rgba(255,90,31,.95),0 0 150px -24px rgba(255,130,60,.8)}}
-.s4p-card.pop .s4p-step{background:rgba(10,6,4,.55);border-color:rgba(255,138,61,.3)}
-.s4p-card.pop .s4p-price .m{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#fff!important}
-.s4p-card.pop .s4p-price .c,.s4p-card.pop .s4p-conn,.s4p-card.pop .s4p-dur{color:#ffd2b8}
-.s4p-card.pop .s4p-feats li{color:#fff}
-.s4p-card.pop .s4p-feats svg{color:#ffb27a}
-.s4p-card.pop .s4p-cta{background:#fff;color:#ff5a1f!important;box-shadow:0 12px 30px -10px rgba(0,0,0,.6)}
-.s4p-card.pop .s4p-rib{background:#fff;color:#ff5a1f}
-@media(max-width:1200px){.s4p-grid{grid-template-columns:repeat(2,1fr)!important;max-width:900px!important;gap:40px 24px!important}}
-@media(max-width:640px){.s4p-grid{grid-template-columns:1fr!important;max-width:440px!important}}
-@media(prefers-reduced-motion:reduce){.s4p-card.pop{animation:none}}
-
-</style>
-<div class="wrap s4p">
-  <div class="s4p-head">
-    <div class="s4p-eye">Pricing</div>
-    <h2>Pick your <span>plan</span></h2>
-    <p>One-time payment. No auto-renewal. Everything included.</p>
-  </div>
-  <div class="s4p-grid" id="s4p-plans"></div>
-  <div class="s4p-trust">
-    <span><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Live in 5–15 min</span>
-    <span><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>7-day money-back guarantee</span>
-    <span><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>24/7 WhatsApp &amp; email support</span>
-    <span><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Visa · Mastercard · Apple Pay · Google Pay · Revolut · Wise</span>
-  </div>
-</div>
-<script>
-(function(){
-  var PLANS=[
-    {name:"Monthly",tag:"TRY IT",months:1,price:19.99},
-    {name:"Basic",tag:"SAVE 33%",months:3,price:39.99},
-    {name:"Standard",tag:"SAVE 42%",months:6,price:69.99},
-    {name:"Premium",tag:"SAVE 58%",months:12,price:99.99,popular:true}
-  ];
-  var FEATURES=["25,000+ Live TV Channels","120,000+ Movies & Series","4K, HDR & Full HD Quality","All the Sport (football, basketball, combat sports and more)","International Channels","Anti-Freeze Servers","EPG (TV Guide Included)","Works on Every Device","24/7 WhatsApp & Email Support","Live in 5–15 Minutes"];
-  var MAX=5, dev=PLANS.map(function(){return 1});
-  function total(p,n){return n===1?p.price:Math.round(p.price*(1+.5*(n-1)))-0.01}
-  var ck='<svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  var crown='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5L3 8z"/></svg>';
-  var ar='<svg width="18" height="18" viewBox="0 0 20 20"><path d="M4 10h12m-5-5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  var box=document.getElementById('s4p-plans');
-  function render(){
-    box.innerHTML=PLANS.map(function(p,i){
-      var n=dev[i],t=total(p,n),s=t.toFixed(2).split('.');
-      return '<div class="s4p-card'+(p.popular?' pop':'')+'">'+
-        (p.popular?'<div class="s4p-rib">'+crown+'Most Popular</div>':'')+
-        '<div class="s4p-title"><h3>'+p.name+'</h3><span class="s4p-tag">'+p.tag+'</span></div>'+
-        '<div class="s4p-dur">'+p.months+(p.months>1?' Months':' Month')+'</div>'+
-        '<div class="s4p-price"><span class="m">$'+s[0]+'</span><span class="c">.'+s[1]+'</span></div>'+
-        '<div class="s4p-conn"><b>'+n+'</b> device'+(n>1?'s':'')+' · ≈ $'+(t/p.months).toFixed(2)+'/mo</div>'+
-        '<div class="s4p-step"><div class="r"><span class="l">Devices</span><div class="ctl">'+
-          '<button type="button" aria-label="Remove a device" data-i="'+i+'" data-d="-1"'+(n<=1?' disabled':'')+'>−</button>'+
-          '<span class="v">'+n+'</span>'+
-          '<button type="button" aria-label="Add a device" data-i="'+i+'" data-d="1"'+(n>=MAX?' disabled':'')+'>+</button></div></div>'+
-          '<div class="n">Each additional device is +50% of the plan price.</div></div>'+
-        '<ul class="s4p-feats">'+FEATURES.map(function(f){return '<li>'+ck+f+'</li>'}).join('')+'</ul>'+
-        '<a class="s4p-cta" href="/order?plan='+p.name+'&devices='+n+'">Order Now '+ar+'</a></div>';
-    }).join('');
-  }
-  box.addEventListener('click',function(e){
-    var b=e.target.closest('[data-i]');if(!b)return;
-    var i=+b.dataset.i;dev[i]=Math.min(MAX,Math.max(1,dev[i]+(+b.dataset.d)));render();
-  });
-  render();
-})();
-</script>
 </section><section class="section section--alt" id="how">
   <div class="wrap">
     <div class="section-head reveal">
