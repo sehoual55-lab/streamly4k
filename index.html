@@ -244,6 +244,17 @@
     var i=+b.dataset.i;dev[i]=Math.min(MAX,Math.max(1,dev[i]+(+b.dataset.d)));render();
   });
   render();
+  function syncBar(){
+    var bar=document.querySelector('[data-s4p-bar]'); if(!bar) return;
+    var i=PLANS.length-1, p=PLANS[i], n=dev[i], t=total(p,n);
+    var s=document.querySelector('[data-s4p-sum]'), tt=document.querySelector('[data-s4p-total]'), pm=document.querySelector('[data-s4p-pm]');
+    if(s) s.textContent=p.months+' Months · '+n+' device'+(n>1?'s':'');
+    if(tt) tt.textContent='$'+t.toFixed(2);
+    if(pm) pm.textContent='≈ $'+(t/p.months).toFixed(2)+'/mo';
+    bar.setAttribute('href','/order?plan='+p.name+'&devices='+n);
+  }
+  syncBar();
+  box.addEventListener('click',function(){ setTimeout(syncBar,0); });
 })();
 </script>
 </section><section class="section section--alt" id="channels">
@@ -1159,14 +1170,14 @@
 <div class="orderbar">
   <div class="orderbar__inner">
     <div class="orderbar__info">
-      <b data-out-summary>12 Months · 1 device</b>
+      <b data-s4p-sum>12 Months · 1 device</b>
       <span class="orderbar__meta">
-        <strong data-out-total>$99.99</strong>
-        <i>&middot;</i><span data-out-permonth-c>&asymp; $8.33/mo</span>
+        <strong data-s4p-total>$99.99</strong>
+        <i>&middot;</i><span data-s4p-pm>&asymp; $8.33/mo</span>
         <i>&middot;</i>no payment taken now
       </span>
     </div>
-    <a href="#" data-order-cta class="btn btn--solid">Order now <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <a href="/order?plan=Premium&amp;devices=1" data-s4p-bar class="btn btn--solid">Order now <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
   </div>
 </div>
 <script src="/assets/js/config.js"></script>
